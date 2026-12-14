@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases and generated vector stores
+chroma_db/
+chroma_db_backup/
+data/chroma_db/
+
+
+# Generated Knowledge Brain data
+task-1-knowledge-brain/data/chunks.jsonl
+task-1-knowledge-brain/data/embeddings.jsonl
+task-1-knowledge-brain/data/chroma_db/
+task-1-knowledge-brain/data/chroma_db_backup/
+
+# Runtime-generated application records
+task-1-knowledge-brain/data/escalations.json
+task-2-inbox-agent/src/data/reviewQueue.json
+task-2-inbox-agent/src/data/autonomyStats.json
+task-3-meeting-to-scope/data/proposals.json

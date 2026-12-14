@@ -1,0 +1,38 @@
+﻿[
+  {
+    "project_id": "PROJECT-001",
+    "client": "Northstar Retail",
+    "baseline": {
+      "meeting_id": "MEETING-001-A",
+      "transcript": "Client: We need an e-commerce website. Customers should browse products, search by category, add products to a cart, and place orders. We need an admin dashboard to manage products and view orders. The website should support email order confirmations."
+    },
+    "follow_up": {
+      "meeting_id": "MEETING-001-B",
+      "transcript": "Client: We also want customers to track their orders. Please remove the email confirmation requirement because we will use SMS notifications instead. We would like a mobile application too, but that can be considered outside the current project."
+    }
+  },
+  {
+    "project_id": "PROJECT-002",
+    "client": "BrightPath Academy",
+    "baseline": {
+      "meeting_id": "MEETING-002-A",
+      "transcript": "Client: We need a learning management platform. Students should register, log in, browse courses, watch recorded lessons, and download learning materials. Instructors should upload courses and manage lessons. Admins should manage users."
+    },
+    "follow_up": {
+      "meeting_id": "MEETING-002-B",
+      "transcript": "Client: We now need online quizzes after each course module. Instructors should also see student progress reports. We no longer need downloadable learning materials because students can access everything online."
+    }
+  },
+  {
+    "project_id": "PROJECT-003",
+    "client": "CareConnect Clinic",
+    "baseline": {
+      "meeting_id": "MEETING-003-A",
+      "transcript": "Client: We need a clinic appointment booking website. Patients should register, view available doctors, book appointments, and receive booking confirmations. Receptionists should manage appointments through an admin dashboard."
+    },
+    "follow_up": {
+      "meeting_id": "MEETING-003-B",
+      "transcript": "Client: Patients should be able to cancel appointments. We also want online payments during booking. Please change booking confirmations from email to SMS. We would eventually like video consultations, but that is not part of the first release."
+    }
+  }
+]
